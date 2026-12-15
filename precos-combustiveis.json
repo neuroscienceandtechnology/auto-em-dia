@@ -1,119 +1,120 @@
 {
  "estados": {
   "AC": {
-   "diesel": 8.05,
-   "etanol": 4.8,
-   "gasolina": 7.17
+   "diesel": 8.23,
+   "etanol": 4.87,
+   "gasolina": 7.36
   },
   "AL": {
-   "diesel": 7.29,
-   "etanol": 4.88,
-   "gasolina": 6.49,
+   "diesel": 7.27,
+   "etanol": 4.86,
+   "gasolina": 6.47,
    "gnv": 4.39
   },
   "AM": {
    "diesel": 7.07,
-   "etanol": 4.88,
-   "gasolina": 6.89
+   "etanol": 4.95,
+   "gasolina": 6.97
   },
   "AP": {
-   "diesel": 7.29,
-   "etanol": 5.67,
-   "gasolina": 6.32
+   "diesel": 7.25,
+   "etanol": 5.76,
+   "gasolina": 6.35
   },
   "BA": {
-   "diesel": 7.13,
-   "etanol": 4.53,
-   "gasolina": 6.5,
+   "diesel": 7.0,
+   "etanol": 4.73,
+   "gasolina": 6.54,
    "gnv": 4.67
   },
   "CE": {
-   "diesel": 7.22,
-   "etanol": 4.89,
-   "gasolina": 6.83,
+   "diesel": 7.17,
+   "etanol": 4.87,
+   "gasolina": 6.78,
    "gnv": 5.55
   },
   "DF": {
-   "diesel": 7.27,
-   "etanol": 4.34,
-   "gasolina": 6.4
+   "diesel": 7.2,
+   "etanol": 4.29,
+   "gasolina": 6.22
   },
   "ES": {
-   "diesel": 6.92,
-   "etanol": 4.94,
-   "gasolina": 6.45,
+   "diesel": 6.91,
+   "etanol": 4.98,
+   "gasolina": 6.48,
    "gnv": 4.68
   },
   "GO": {
-   "diesel": 6.92,
-   "etanol": 4.33,
-   "gasolina": 6.46
+   "diesel": 6.84,
+   "etanol": 4.41,
+   "gasolina": 6.45
   },
   "MA": {
-   "diesel": 7.3,
-   "etanol": 4.9,
-   "gasolina": 6.25
+   "diesel": 7.12,
+   "etanol": 4.86,
+   "gasolina": 6.23
   },
   "MG": {
-   "diesel": 7.0,
+   "diesel": 6.92,
    "etanol": 4.42,
-   "gasolina": 6.37,
-   "gnv": 5.36
+   "gasolina": 6.38,
+   "gnv": 5.42
   },
   "MS": {
-   "diesel": 7.26,
-   "etanol": 4.16,
-   "gasolina": 6.43
+   "diesel": 7.3,
+   "etanol": 4.18,
+   "gasolina": 6.43,
+   "gnv": 4.54
   },
   "MT": {
-   "diesel": 7.34,
-   "etanol": 4.23,
-   "gasolina": 6.72,
+   "diesel": 7.15,
+   "etanol": 4.24,
+   "gasolina": 6.7,
    "gnv": 3.99
   },
   "PA": {
-   "diesel": 7.42,
+   "diesel": 7.35,
    "etanol": 4.57,
-   "gasolina": 6.4
+   "gasolina": 6.36
   },
   "PB": {
-   "diesel": 7.21,
-   "etanol": 4.43,
-   "gasolina": 6.25,
+   "diesel": 7.15,
+   "etanol": 4.44,
+   "gasolina": 6.24,
    "gnv": 4.99
   },
   "PE": {
-   "diesel": 6.9,
-   "etanol": 4.61,
-   "gasolina": 6.61,
+   "diesel": 6.79,
+   "etanol": 4.65,
+   "gasolina": 6.59,
    "gnv": 4.87
   },
   "PI": {
-   "diesel": 7.52,
-   "etanol": 4.69,
-   "gasolina": 6.45
+   "diesel": 7.54,
+   "etanol": 4.68,
+   "gasolina": 6.46
   },
   "PR": {
-   "diesel": 7.34,
-   "etanol": 4.48,
+   "diesel": 7.23,
+   "etanol": 4.49,
    "gasolina": 6.66,
-   "gnv": 4.79
-  },
-  "RJ": {
-   "diesel": 7.1,
-   "etanol": 4.91,
-   "gasolina": 6.58,
    "gnv": 4.69
   },
+  "RJ": {
+   "diesel": 7.13,
+   "etanol": 4.96,
+   "gasolina": 6.6,
+   "gnv": 4.71
+  },
   "RN": {
-   "diesel": 7.22,
-   "etanol": 4.65,
-   "gasolina": 6.19,
-   "gnv": 4.99
+   "diesel": 7.2,
+   "etanol": 4.6,
+   "gasolina": 6.03,
+   "gnv": 4.98
   },
   "RO": {
-   "diesel": 7.48,
-   "etanol": 5.15,
+   "diesel": 7.5,
+   "etanol": 5.12,
    "gasolina": 7.41
   },
   "RR": {
@@ -122,37 +123,37 @@
    "gasolina": 7.57
   },
   "RS": {
-   "diesel": 7.1,
-   "etanol": 4.74,
-   "gasolina": 6.21,
-   "gnv": 5.41
+   "diesel": 7.07,
+   "etanol": 4.79,
+   "gasolina": 6.29,
+   "gnv": 5.43
   },
   "SC": {
-   "diesel": 7.18,
-   "etanol": 4.65,
-   "gasolina": 6.31,
-   "gnv": 4.65
+   "diesel": 7.17,
+   "etanol": 4.64,
+   "gasolina": 6.34,
+   "gnv": 4.71
   },
   "SE": {
-   "diesel": 6.88,
-   "etanol": 5.11,
-   "gasolina": 6.81,
+   "diesel": 6.85,
+   "etanol": 5.12,
+   "gasolina": 6.83,
    "gnv": 4.75
   },
   "SP": {
-   "diesel": 7.28,
-   "etanol": 4.21,
-   "gasolina": 6.39,
-   "gnv": 5.17
+   "diesel": 7.18,
+   "etanol": 4.23,
+   "gasolina": 6.37,
+   "gnv": 5.19
   },
   "TO": {
-   "diesel": 7.38,
-   "etanol": 5.07,
-   "gasolina": 6.97
+   "diesel": 7.12,
+   "etanol": 4.99,
+   "gasolina": 6.79
   }
  },
- "fim": "2026-12-05",
+ "fim": "2026-12-12",
  "fonte": "ANP — Levantamento de Preços de Combustíveis",
- "geradoEm": "2026-12-08T01:35:07Z",
- "inicio": "2026-11-29"
+ "geradoEm": "2026-12-15T09:46:04Z",
+ "inicio": "2026-12-06"
 }
