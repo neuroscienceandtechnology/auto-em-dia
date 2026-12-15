@@ -21,9 +21,31 @@ def norm(s):
     return re.sub(r"\s+", " ", s).strip().upper()
 
 
-def get(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
-        return r.read()
+def get(url, tentativas=5):
+    """gov.br oscila bastante: tenta de novo com espera crescente antes de desistir."""
+    import time
+    for i in range(tentativas):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+                return r.read()
+        except Exception as e:
+            if i == tentativas - 1:
+                raise
+            print(f"Falha ao baixar ({e}); nova tentativa em {15 * (i + 1)} s")
+            time.sleep(15 * (i + 1))
+
+
+def candidatos_diretos():
+    """Plano B, sem depender da página: o arquivo segue o padrão
+    arquivos-lpc/AAAA/resumo_semanal_lpc_<domingo>_<sábado>.xlsx. Tenta as últimas semanas."""
+    from datetime import date, timedelta
+    hoje = date.today()
+    sabado = hoje - timedelta(days=(hoje.weekday() - 5) % 7)
+    base = "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/arquivos-lpc"
+    for k in range(4):
+        fim = sabado - timedelta(days=7 * k)
+        ini = fim - timedelta(days=6)
+        yield f"{base}/{ini.year}/resumo_semanal_lpc_{ini:%Y-%m-%d}_{fim:%Y-%m-%d}.xlsx"
 
 
 def latest_xlsx():
@@ -63,12 +85,28 @@ def parse(data):
             "geradoEm": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "estados": estados}
 
 
+def baixar_planilha():
+    try:
+        url = latest_xlsx()
+        if url.startswith("/"):
+            url = "https://www.gov.br" + url
+        print("Planilha:", url)
+        return get(url)
+    except BaseException as e:  # inclui sys.exit de latest_xlsx
+        print(f"Página da ANP falhou ({e}); tentando o endereço direto do arquivo")
+    for url in candidatos_diretos():
+        try:
+            data = get(url, tentativas=2)
+            if data[:2] == b"PK":  # xlsx de verdade (zip), não uma página de erro
+                print("Planilha (direto):", url)
+                return data
+        except Exception as e:
+            print("Sem arquivo em", url, f"({e})")
+    sys.exit("Não foi possível baixar a planilha da ANP")
+
+
 if __name__ == "__main__":
-    url = latest_xlsx()
-    if url.startswith("/"):
-        url = "https://www.gov.br" + url
-    print("Planilha:", url)
-    result = parse(get(url))
+    result = parse(baixar_planilha())
     if len(result["estados"]) < 20:
         sys.exit(f"Poucos estados lidos ({len(result['estados'])}); formato da planilha mudou?")
     out = sys.argv[1] if len(sys.argv) > 1 else "precos-combustiveis.json"

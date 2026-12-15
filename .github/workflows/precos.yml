@@ -3,7 +3,7 @@ name: Preços de combustível (ANP)
 # Lê o levantamento semanal da ANP e publica precos-combustiveis.json (média por estado) no GitHub Pages.
 on:
   schedule:
-    - cron: "0 12 * * 1,3,5"
+    - cron: "0 12 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -16,8 +16,8 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: pip install openpyxl
