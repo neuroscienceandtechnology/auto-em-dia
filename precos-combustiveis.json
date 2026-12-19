@@ -1,159 +1,158 @@
 {
  "estados": {
   "AC": {
-   "diesel": 8.23,
-   "etanol": 4.87,
-   "gasolina": 7.36
+   "diesel": 8.0,
+   "etanol": 4.88,
+   "gasolina": 7.37
   },
   "AL": {
-   "diesel": 7.27,
+   "diesel": 7.19,
    "etanol": 4.86,
-   "gasolina": 6.47,
+   "gasolina": 6.46,
    "gnv": 4.39
   },
   "AM": {
-   "diesel": 7.07,
-   "etanol": 4.95,
-   "gasolina": 6.97
+   "diesel": 7.03,
+   "etanol": 4.64,
+   "gasolina": 6.45
   },
   "AP": {
-   "diesel": 7.25,
-   "etanol": 5.76,
-   "gasolina": 6.35
+   "diesel": 7.4,
+   "gasolina": 6.44
   },
   "BA": {
-   "diesel": 7.0,
-   "etanol": 4.73,
-   "gasolina": 6.54,
-   "gnv": 4.67
+   "diesel": 6.81,
+   "etanol": 4.69,
+   "gasolina": 6.46,
+   "gnv": 4.64
   },
   "CE": {
-   "diesel": 7.17,
-   "etanol": 4.87,
-   "gasolina": 6.78,
+   "diesel": 7.13,
+   "etanol": 4.86,
+   "gasolina": 6.73,
    "gnv": 5.55
   },
   "DF": {
    "diesel": 7.2,
-   "etanol": 4.29,
-   "gasolina": 6.22
+   "etanol": 4.46,
+   "gasolina": 6.5
   },
   "ES": {
-   "diesel": 6.91,
-   "etanol": 4.98,
-   "gasolina": 6.48,
-   "gnv": 4.68
+   "diesel": 6.94,
+   "etanol": 4.95,
+   "gasolina": 6.44,
+   "gnv": 4.45
   },
   "GO": {
-   "diesel": 6.84,
-   "etanol": 4.41,
-   "gasolina": 6.45
+   "diesel": 6.71,
+   "etanol": 4.45,
+   "gasolina": 6.46
   },
   "MA": {
-   "diesel": 7.12,
-   "etanol": 4.86,
-   "gasolina": 6.23
+   "diesel": 6.95,
+   "etanol": 4.92,
+   "gasolina": 6.17
   },
   "MG": {
-   "diesel": 6.92,
-   "etanol": 4.42,
-   "gasolina": 6.38,
+   "diesel": 6.86,
+   "etanol": 4.4,
+   "gasolina": 6.36,
    "gnv": 5.42
   },
   "MS": {
-   "diesel": 7.3,
-   "etanol": 4.18,
-   "gasolina": 6.43,
+   "diesel": 7.22,
+   "etanol": 4.17,
+   "gasolina": 6.41,
    "gnv": 4.54
   },
   "MT": {
-   "diesel": 7.15,
-   "etanol": 4.24,
+   "diesel": 7.25,
+   "etanol": 4.29,
    "gasolina": 6.7,
    "gnv": 3.99
   },
   "PA": {
-   "diesel": 7.35,
-   "etanol": 4.57,
-   "gasolina": 6.36
+   "diesel": 7.32,
+   "etanol": 4.65,
+   "gasolina": 6.34
   },
   "PB": {
-   "diesel": 7.15,
-   "etanol": 4.44,
-   "gasolina": 6.24,
+   "diesel": 7.11,
+   "etanol": 4.43,
+   "gasolina": 6.23,
    "gnv": 4.99
   },
   "PE": {
-   "diesel": 6.79,
-   "etanol": 4.65,
-   "gasolina": 6.59,
-   "gnv": 4.87
+   "diesel": 6.73,
+   "etanol": 4.92,
+   "gasolina": 6.64,
+   "gnv": 4.88
   },
   "PI": {
-   "diesel": 7.54,
-   "etanol": 4.68,
-   "gasolina": 6.46
+   "diesel": 7.44,
+   "etanol": 4.69,
+   "gasolina": 6.47
   },
   "PR": {
-   "diesel": 7.23,
+   "diesel": 7.18,
    "etanol": 4.49,
-   "gasolina": 6.66,
+   "gasolina": 6.67,
    "gnv": 4.69
   },
   "RJ": {
    "diesel": 7.13,
    "etanol": 4.96,
    "gasolina": 6.6,
-   "gnv": 4.71
+   "gnv": 4.69
   },
   "RN": {
-   "diesel": 7.2,
+   "diesel": 7.13,
    "etanol": 4.6,
-   "gasolina": 6.03,
+   "gasolina": 5.99,
    "gnv": 4.98
   },
   "RO": {
-   "diesel": 7.5,
-   "etanol": 5.12,
-   "gasolina": 7.41
+   "diesel": 7.49,
+   "etanol": 5.13,
+   "gasolina": 7.4
   },
   "RR": {
-   "diesel": 7.6,
+   "diesel": 7.54,
    "etanol": 5.37,
    "gasolina": 7.57
   },
   "RS": {
-   "diesel": 7.07,
-   "etanol": 4.79,
-   "gasolina": 6.29,
+   "diesel": 7.0,
+   "etanol": 4.84,
+   "gasolina": 6.32,
    "gnv": 5.43
   },
   "SC": {
-   "diesel": 7.17,
-   "etanol": 4.64,
-   "gasolina": 6.34,
+   "diesel": 7.12,
+   "etanol": 4.66,
+   "gasolina": 6.33,
    "gnv": 4.71
   },
   "SE": {
-   "diesel": 6.85,
+   "diesel": 6.95,
    "etanol": 5.12,
    "gasolina": 6.83,
    "gnv": 4.75
   },
   "SP": {
-   "diesel": 7.18,
+   "diesel": 7.12,
    "etanol": 4.23,
    "gasolina": 6.37,
-   "gnv": 5.19
+   "gnv": 5.78
   },
   "TO": {
-   "diesel": 7.12,
-   "etanol": 4.99,
+   "diesel": 6.99,
+   "etanol": 4.97,
    "gasolina": 6.79
   }
  },
- "fim": "2026-12-12",
+ "fim": "2026-12-19",
  "fonte": "ANP — Levantamento de Preços de Combustíveis",
- "geradoEm": "2026-12-15T09:46:04Z",
- "inicio": "2026-12-06"
+ "geradoEm": "2026-12-19T16:26:54Z",
+ "inicio": "2026-12-13"
 }
